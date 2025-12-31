@@ -6,10 +6,16 @@ A convenient way of extracting approved ads from the Idena network. Much of the 
 
 This library is published in the NPM registry and can be installed using any compatible package manager.
 
+Installation:
 ```sh
 npm install idena-approved-ads --save
+```
 
-const idenaApprovedAds = new IdenaApprovedAds({ idenaNodeUrl: 'url', idenaNodeApiKey: 'key' });
+Usage:
+```
+import { IdenaApprovedAds } from 'idena-approved-ads';
 
-const approvedAds = await idenaApprovedAds.getApprovedAds();
+const client = new IdenaApprovedAds({ idenaNodeUrl: 'url', idenaNodeApiKey: 'key' });
+
+const approvedAds = await client.getApprovedAds();
 ```

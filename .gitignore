@@ -31,3 +31,4 @@ pnpmfile.js
 *.log.*
 
 dist/
+types/
