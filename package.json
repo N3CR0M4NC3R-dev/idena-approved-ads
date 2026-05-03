@@ -1,6 +1,6 @@
 {
   "name": "idena-approved-ads",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "a convenient way of extracting approved ads from the Idena network.",
   "homepage": "https://github.com/N3CR0M4NC3R-dev/idena-approved-ads#readme",
   "bugs": {
@@ -26,7 +26,7 @@
   },
   "dependencies": {
     "@bufbuild/protobuf": "^2.10.2",
-    "idena-sdk-js-lite": "^0.1.0"
+    "idena-sdk-js-lite": "^0.2.0"
   },
   "devDependencies": {
     "rollup-plugin-typescript2": "^0.36.0",
